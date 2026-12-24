@@ -1,5 +1,6 @@
 {
-  "version": "1.3.2",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/damaijia-updates/main/damaijia-ximao-v1.3.2-client.zip",
-  "note": "大卖家版 1.3.2：没有类目的商品不再中断洗图（跳过补必填，标题主图照常），并在日志里提醒先补类目；1.3.1 的封面同步与属性超长截断继续生效。"
+  "version": "1.5.21",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/JAYKOU411-DAMAIJIA-UPDATE/main/damaijia-ximao-v1.5.21-client.zip",
+  "note": "大卖家版 1.5.21：修「洗图后速卖通原链接 SKU 编码等参数丢失、上架因 material 属性重复被打回」。根因：洗图详情接口 /api/product/get 不返回 aeId（SKU 编码），ERP 全量覆盖会把没有的字段清空；现改为读详情后自动从编辑页 getSimple 按规格指纹补回 aeId（真机 49/49 全保住），原箱/重量/库存/包装尺寸/物流属性本就保留。另：自定义属性里属性名就是 Material/材质 的一项自动删除，避免与产品属性「材质」重复被打回（产品属性材质保留）。保留 1.5.20 场景图真 3:4 等全部能力。",
+  "rollout": "full"
 }
